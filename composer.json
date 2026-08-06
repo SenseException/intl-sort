@@ -17,8 +17,8 @@
   },
   "require-dev": {
     "infection/infection": "^0.31.9",
-    "phpstan/phpstan": "^2.1",
-    "phpunit/phpunit": "^12.4",
+    "phpstan/phpstan": "^2.2",
+    "phpunit/phpunit": "^12.5",
     "doctrine/coding-standard": "^14.0",
     "phpstan/phpstan-strict-rules": "^2.0",
     "phpstan/phpstan-deprecation-rules": "^2.0"
